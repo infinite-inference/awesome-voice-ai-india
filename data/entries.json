@@ -729,6 +729,21 @@
     "verified_on": "2026-12-01"
   },
   {
+    "name": "ReadAloud API",
+    "url": "https://readaloudai.org/developers",
+    "category": "Speech models and APIs > Commercial APIs",
+    "one_line": "Text-to-speech API with an OpenAI-compatible endpoint; the docs list Hindi among the voice languages, and the voice catalog includes Diya and Arnav, which speak Hindi and Indian English.",
+    "languages": [
+      "hi",
+      "en"
+    ],
+    "pricing_page_url": null,
+    "open_source": false,
+    "license": null,
+    "see_also": [],
+    "verified_on": "2027-01-01"
+  },
+  {
     "name": "Sarvam Bulbul",
     "url": "https://www.sarvam.ai/apis/text-to-speech",
     "category": "Speech models and APIs > Commercial APIs",

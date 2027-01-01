@@ -369,6 +369,18 @@ Pages that only render with JavaScript, or that refused automated requests, were
   - https://www.plivo.com/blog/introducing-koyal-text-to-speech/ (HTTP 200): "By Team Plivo · November 18, 2026"
 - Pricing page: https://www.plivo.com/pricing/ - HTTP 200
 
+#### ReadAloud API
+
+- Link: https://readaloudai.org/developers - HTTP 200
+- Line: Text-to-speech API with an OpenAI-compatible endpoint; the docs list Hindi among the voice languages, and the voice catalog includes Diya and Arnav, which speak Hindi and Indian English.
+- Evidence:
+  - https://readaloudai.org/developers (HTTP 200): "Use the OpenAI-compatible endpoint with any OpenAI SDK"
+  - https://readaloudai.org/developers (HTTP 200): "the English, German, Spanish, French, Italian, Brazilian Portuguese, Czech, Dutch, Finnish, Greek, Hindi, Hungarian, Indonesian, Japanese, Polish, Portuguese, Romanian, Russian, Swedish, Turkish, Ukrainian, Danish, Vietnamese, Catalan and Arabic beta voices are ordinary voice ids too"
+  - https://api.readaloudai.org/v1/catalog (HTTP 200, public JSON, no key): {"voice_id":"diya","name":"Diya","category":"premade","language":"hi","languages":["hi","en"],"dialect":"Indian","gender":"female","tier":"studio"}
+  - https://api.readaloudai.org/v1/catalog (HTTP 200, public JSON, no key): {"voice_id":"arnav","name":"Arnav","category":"premade","language":"en","languages":["en","hi"],"dialect":"Indian","gender":"male","tier":"studio"}
+- Checked on 1 January 2027.
+- Pricing page: none linked (prices are not listed in this README).
+
 #### Sarvam Bulbul
 
 - Link: https://www.sarvam.ai/apis/text-to-speech - HTTP 200
